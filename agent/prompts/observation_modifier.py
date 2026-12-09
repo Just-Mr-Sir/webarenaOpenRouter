@@ -1,10 +1,9 @@
-class ObservationModifier:
-    def modify(self, observation, special_char):
+
+def modify(observation, special_char):
         """
         Replace spaces between first and last quotation marks
         on each line with a supplied "special" character.
         """
-
         
         if not isinstance(observation, str):
             raise TypeError("Observation must be a string")
