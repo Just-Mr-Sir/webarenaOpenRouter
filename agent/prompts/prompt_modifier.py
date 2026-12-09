@@ -1,5 +1,5 @@
-class PromptModifier:
-    def modify(self, og_prompt, add_instruction):
+
+def modify(og_prompt, add_instruction):
         if not add_instruction:
             return og_prompt
 
